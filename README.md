@@ -1,12 +1,12 @@
 # Small Shop Inventory System
 
-**Group number:** G00  (change this)
+**Group number:** G05  (change this)
 
 | Member | Full name | Student ID |
 |--------|-----------|------------|
-| A | ... | ... |
-| B | ... | ... |
-| C | ... | ... |
+| A | Liangkaiwei | 2606896233 |
+| B | Dengzixuan | 2606896196 |
+| C | Rasha Aladino Rayendra | 2006606580 |
 
 ## Description
 A text-menu Python program for a small shop. The owner can add products, sell
@@ -19,7 +19,7 @@ review sales history. Data is saved to `shop_data.json` between runs.
 - Standard library only.
 
 ## Links
-- Git repository: (paste link here, make sure the lecturer can access it)
+- Git repository: (https://github.com/KkhevyY/G05-InventrorySystem.git)
 - Demo video: (paste link here)
 
 ## Where each required element is
